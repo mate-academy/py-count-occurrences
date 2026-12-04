@@ -3,6 +3,6 @@ def count_occurrences(phrase: str, letter: str) -> int:
     pass
     i=0
     for l in phrase:
-        if l=letter:
+        if l==letter:
             i+=1
     return i
