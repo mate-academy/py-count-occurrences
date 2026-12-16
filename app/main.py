@@ -4,5 +4,3 @@ def count_occurrences(phrase: str, letter: str) -> int:
         if letter == i:
             occ += 1
     return occ
-
-print(count_occurrences("salut", "a"))
