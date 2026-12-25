@@ -1,3 +1,7 @@
 def count_occurrences(phrase: str, letter: str) -> int:
-    # write your code here
-    pass
+    count = 0
+    phrase = phrase.lower()
+    for current in phrase:
+        if letter.lower() == current:
+            count += 1
+    return count
