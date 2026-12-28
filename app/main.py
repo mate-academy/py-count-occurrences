@@ -1,3 +1,5 @@
 def count_occurrences(phrase: str, letter: str) -> int:
-    # write your code here
-    pass
+    phrase_up = phrase.upper()
+    letter_up = letter.upper()
+    count = phrase_up.count(letter_up)
+    return count
